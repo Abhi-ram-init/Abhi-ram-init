@@ -390,6 +390,7 @@
     <text x="601.5" y="58" class="mono m-lbl">Sep</text>
     <text x="659.5" y="58" class="mono m-lbl">Oct</text>
     <text x="732.0" y="58" class="mono m-lbl">Nov</text>
+    <text x="790.0" y="58" class="mono m-lbl">Dec</text>
   </g>
 
   <!-- Weekday Labels -->
@@ -767,6 +768,7 @@
     <rect x="775.5" y="153.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
     <rect x="790.0" y="66.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
     <rect x="790.0" y="80.5" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
+    <rect x="790.0" y="95.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
   </g>
 
   <!-- 2D Chronological Falling Commit Blocks -->
@@ -884,6 +886,6 @@
       ORDER: OLDEST → LATEST  ·  TOTAL: <tspan fill="#04A3DC" font-weight="700">104</tspan>
     </text>
 
-    <text x="412.0" y="227" text-anchor="middle" class="foot-note">REALTIME GITHUB COMMITS  ·  NOV '25 – NOV '26  ·  2D BLOCKS FALL IN CHRONOLOGICAL ORDER</text>
+    <text x="412.0" y="227" text-anchor="middle" class="foot-note">REALTIME GITHUB COMMITS  ·  NOV '25 – DEC '26  ·  2D BLOCKS FALL IN CHRONOLOGICAL ORDER</text>
   </g>
 </svg>
