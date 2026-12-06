@@ -379,18 +379,18 @@
   <!-- Month Headers -->
   <g>
     <text x="36.0" y="58" class="mono m-lbl">Dec</text>
-    <text x="94.0" y="58" class="mono m-lbl">Jan</text>
-    <text x="166.5" y="58" class="mono m-lbl">Feb</text>
-    <text x="224.5" y="58" class="mono m-lbl">Mar</text>
-    <text x="282.5" y="58" class="mono m-lbl">Apr</text>
-    <text x="340.5" y="58" class="mono m-lbl">May</text>
-    <text x="413.0" y="58" class="mono m-lbl">Jun</text>
-    <text x="471.0" y="58" class="mono m-lbl">Jul</text>
-    <text x="529.0" y="58" class="mono m-lbl">Aug</text>
-    <text x="601.5" y="58" class="mono m-lbl">Sep</text>
-    <text x="659.5" y="58" class="mono m-lbl">Oct</text>
-    <text x="732.0" y="58" class="mono m-lbl">Nov</text>
-    <text x="790.0" y="58" class="mono m-lbl">Dec</text>
+    <text x="79.5" y="58" class="mono m-lbl">Jan</text>
+    <text x="152.0" y="58" class="mono m-lbl">Feb</text>
+    <text x="210.0" y="58" class="mono m-lbl">Mar</text>
+    <text x="268.0" y="58" class="mono m-lbl">Apr</text>
+    <text x="326.0" y="58" class="mono m-lbl">May</text>
+    <text x="398.5" y="58" class="mono m-lbl">Jun</text>
+    <text x="456.5" y="58" class="mono m-lbl">Jul</text>
+    <text x="514.5" y="58" class="mono m-lbl">Aug</text>
+    <text x="587.0" y="58" class="mono m-lbl">Sep</text>
+    <text x="645.0" y="58" class="mono m-lbl">Oct</text>
+    <text x="717.5" y="58" class="mono m-lbl">Nov</text>
+    <text x="775.5" y="58" class="mono m-lbl">Dec</text>
   </g>
 
   <!-- Weekday Labels -->
@@ -767,103 +767,97 @@
     <rect x="775.5" y="138.5" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
     <rect x="775.5" y="153.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
     <rect x="790.0" y="66.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
-    <rect x="790.0" y="80.5" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
-    <rect x="790.0" y="95.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
-    <rect x="790.0" y="109.5" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
-    <rect x="790.0" y="124.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
-    <rect x="790.0" y="138.5" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
-    <rect x="790.0" y="153.0" width="11.5" height="11.5" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>
   </g>
 
   <!-- 2D Chronological Falling Commit Blocks -->
   <g id="commit-bricks" clip-path="url(#playfieldClip)">
     <g class="b_0">
       <title>2026-06-01: 1 commit</title>
-      <rect x="413.0" y="80.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="398.5" y="80.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_1">
       <title>2026-06-03: 2 commits</title>
-      <rect x="413.0" y="109.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="398.5" y="109.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_2">
       <title>2026-06-06: 12 commits</title>
-      <rect x="413.0" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier4Grad)"/>
+      <rect x="398.5" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier4Grad)"/>
     </g>
     <g class="b_3">
       <title>2026-06-11: 4 commits</title>
-      <rect x="427.5" y="124.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="413.0" y="124.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_4">
       <title>2026-09-18: 1 commit</title>
-      <rect x="630.5" y="138.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="616.0" y="138.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_5">
       <title>2026-10-03: 3 commits</title>
-      <rect x="659.5" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="645.0" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_6">
       <title>2026-10-04: 4 commits</title>
-      <rect x="674.0" y="66.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="659.5" y="66.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_7">
       <title>2026-10-05: 4 commits</title>
-      <rect x="674.0" y="80.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="659.5" y="80.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_8">
       <title>2026-10-10: 8 commits</title>
-      <rect x="674.0" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier3Grad)"/>
+      <rect x="659.5" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier3Grad)"/>
     </g>
     <g class="b_9">
       <title>2026-10-11: 1 commit</title>
-      <rect x="688.5" y="66.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="674.0" y="66.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_10">
       <title>2026-10-15: 4 commits</title>
-      <rect x="688.5" y="124.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="674.0" y="124.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_11">
       <title>2026-10-16: 4 commits</title>
-      <rect x="688.5" y="138.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="674.0" y="138.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_12">
       <title>2026-10-17: 2 commits</title>
-      <rect x="688.5" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="674.0" y="153.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_13">
       <title>2026-10-20: 4 commits</title>
-      <rect x="703.0" y="95.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="688.5" y="95.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_14">
       <title>2026-10-21: 6 commits</title>
-      <rect x="703.0" y="109.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier3Grad)"/>
+      <rect x="688.5" y="109.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier3Grad)"/>
     </g>
     <g class="b_15">
       <title>2026-10-25: 15 commits</title>
-      <rect x="717.5" y="66.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier4Grad)"/>
+      <rect x="703.0" y="66.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier4Grad)"/>
     </g>
     <g class="b_16">
       <title>2026-10-27: 2 commits</title>
-      <rect x="717.5" y="95.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="703.0" y="95.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_17">
       <title>2026-11-02: 1 commit</title>
-      <rect x="732.0" y="80.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="717.5" y="80.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_18">
       <title>2026-11-24: 5 commits</title>
-      <rect x="775.5" y="95.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
+      <rect x="761.0" y="95.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier2Grad)"/>
     </g>
     <g class="b_19">
       <title>2026-11-25: 17 commits</title>
-      <rect x="775.5" y="109.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier4Grad)"/>
+      <rect x="761.0" y="109.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier4Grad)"/>
     </g>
     <g class="b_20">
       <title>2026-11-26: 2 commits</title>
-      <rect x="775.5" y="124.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="761.0" y="124.0" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
     <g class="b_21">
       <title>2026-11-27: 1 commit</title>
-      <rect x="775.5" y="138.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
+      <rect x="761.0" y="138.5" width="11.5" height="11.5" rx="1.2" fill="url(#tier1Grad)"/>
     </g>
   </g>
 
@@ -890,6 +884,6 @@
       ORDER: OLDEST → LATEST  ·  TOTAL: <tspan fill="#04A3DC" font-weight="700">103</tspan>
     </text>
 
-    <text x="412.0" y="227" text-anchor="middle" class="foot-note">REALTIME GITHUB COMMITS  ·  NOV '25 – DEC '26  ·  2D BLOCKS FALL IN CHRONOLOGICAL ORDER</text>
+    <text x="412.0" y="227" text-anchor="middle" class="foot-note">REALTIME GITHUB COMMITS  ·  DEC '25 – DEC '26  ·  2D BLOCKS FALL IN CHRONOLOGICAL ORDER</text>
   </g>
 </svg>
