@@ -75,15 +75,18 @@ def _darken(rgb: Tuple[int, int, int], factor: float) -> str:
 
 
 def build_monochrome_cyan_palette() -> Dict[int, Tuple[str, str]]:
-    """Build 4 pure 2D single-hue tiers varying by saturation, gradient, and phi-luminance."""
-    base_contrast = 2.60
-    saturations = {1: 0.78, 2: 0.88, 3: 0.96, 4: 1.00}
+    """Build 4 pure 2D single-hue tiers varying by saturation, gradient, and phi-luminance.
+
+    Uses base_contrast=3.35 so even minimum (1-commit) days stand out crisply against empty slots.
+    """
+    base_contrast = 3.35
+    saturations = {1: 0.80, 2: 0.88, 3: 0.96, 4: 1.00}
     palette: Dict[int, Tuple[str, str]] = {}
     for tier in range(1, 5):
         target_cr = base_contrast * (PHI ** (tier - 1))
         rgb = _solve_monochrome_rgb(SINGLE_HUE_DEG, saturations[tier], target_cr, BG_RGB)
         start_hex = f"#{rgb[0]:02X}{rgb[1]:02X}{rgb[2]:02X}"
-        end_hex = _darken(rgb, 0.82)
+        end_hex = _darken(rgb, 0.88)
         palette[tier] = (start_hex, end_hex)
     return palette
 
@@ -277,13 +280,13 @@ def render_svg(username: str, days: List[ContributionDay], total_header: Optiona
     end_lbl = datetime.strptime(end_date, "%Y-%m-%d").strftime("%b '%y").upper()
 
     n_active = len(active_days)
-    cycle_s = round(max(10.0, min(20.0, 5.5 + n_active * 0.25)), 2)
+    cycle_s = round(max(9.0, min(18.0, 4.8 + n_active * 0.22)), 2)
     month_labels = compute_month_labels(days)
 
     css_keyframes: List[str] = []
     drop_span_start = 3.0
-    drop_span_end = 58.0
-    drop_dur_pct = 14.0
+    drop_span_end = 48.0
+    drop_dur_pct = 12.0
 
     stagger = (drop_span_end - drop_span_start - drop_dur_pct) / max(1, n_active - 1) if n_active > 1 else 0.0
     sample_us = (0.125, 0.25, 0.375, 0.50, 0.625, 0.75, 0.875)
@@ -321,13 +324,13 @@ def render_svg(username: str, days: List[ContributionDay], total_header: Optiona
       .b_{idx} {{ animation: drop_{idx} {cycle_s:.2f}s linear infinite; }}"""
         )
 
-    # Pure flat 2D empty grid squares
+    # Pure flat 2D empty grid squares (low luminance so minimum 1-commit tiles contrast sharply)
     empty_slots_svg: List[str] = []
     for d in days:
         cx = margin_left + d.col * step
         cy = grid_y + d.row * step
         empty_slots_svg.append(
-            f'    <rect x="{cx:.1f}" y="{cy:.1f}" width="{cell:.1f}" height="{cell:.1f}" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.8"/>'
+            f'    <rect x="{cx:.1f}" y="{cy:.1f}" width="{cell:.1f}" height="{cell:.1f}" rx="1.2" fill="#0B111E" stroke="#152138" stroke-width="0.8"/>'
         )
 
     # Pure flat 2D falling arcade blocks (continuous smooth drop loop, zero in-place pop)
@@ -452,7 +455,7 @@ def render_svg(username: str, days: List[ContributionDay], total_header: Optiona
 
   <g class="mono">
     <text x="{legend_x}" y="{legend_y}" class="leg-lbl">0</text>
-    <rect x="{legend_x + 12}" y="{legend_y - 9}" width="11" height="11" rx="1.2" fill="#0C1322" stroke="#162238" stroke-width="0.9"/>
+    <rect x="{legend_x + 12}" y="{legend_y - 9}" width="11" height="11" rx="1.2" fill="#0B111E" stroke="#152138" stroke-width="0.9"/>
 
     <rect x="{legend_x + 34}" y="{legend_y - 9}" width="11" height="11" rx="1.2" fill="url(#tier1Grad)"/>
     <text x="{legend_x + 49}" y="{legend_y}" class="leg-lbl">1–2</text>
