@@ -51,3 +51,8 @@ adapters/
 model_capabilities.yaml
 scripts/
 
+# Local LinkedIn profile banner generator & assets (keep local, do not push to GitHub)
+assets/linkedin-backdrop.jpg
+assets/linkedin-banner.png
+.github/generators/generate_linkedin_banner.ps1
+
